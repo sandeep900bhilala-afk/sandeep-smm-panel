@@ -223,5 +223,18 @@ footer {
 
   console.log("Supabase connected");
 </script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<script>
+  const SUPABASE_URL = "YAHAN_APNA_PROJECT_URL_DALO";
+  const SUPABASE_KEY = "YAHAN_APNI_PUBLISHABLE_KEY_DALO";
+
+  const supabaseClient = window.supabase.createClient(
+    SUPABASE_URL,
+    SUPABASE_KEY
+  );
+
+  console.log("Supabase connected");
+</script>
 </body>
 </html>
