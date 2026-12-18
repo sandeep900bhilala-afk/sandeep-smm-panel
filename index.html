@@ -210,6 +210,18 @@ footer {
 <footer>
   © 2026 Sandeep SMM Panel. All Rights Reserved.
 </footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 
+<script>
+  const SUPABASE_URL = "https://apasyhfmsfdnpkciwggr.supabase.co/rest/v1/";
+  const SUPABASE_KEY = "sb_publishable_YrHta2HLDe5z4Tj11aflZw_QisJz7CQ";
+
+  const supabaseClient = window.supabase.createClient(
+    SUPABASE_URL,
+    SUPABASE_KEY
+  );
+
+  console.log("Supabase connected");
+</script>
 </body>
 </html>
